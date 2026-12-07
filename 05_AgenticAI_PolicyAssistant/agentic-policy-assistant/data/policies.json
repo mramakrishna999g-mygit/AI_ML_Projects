@@ -1,0 +1,42 @@
+[
+  {
+    "doc_id": "POL-001",
+    "text": "Employees are required to use strong passwords and enable two-factor authentication on all company accounts.",
+    "date": "2025-01-15"
+  },
+  {
+    "doc_id": "POL-002",
+    "text": "Remote work policy allows employees to work from home up to two days per week with manager approval.",
+    "date": "2025-02-01"
+  },
+  {
+    "doc_id": "POL-003",
+    "text": "All expense reports must be submitted within 30 days of incurring the expense along with valid receipts.",
+    "date": "2025-03-10"
+  },
+  {
+    "doc_id": "POL-004",
+    "text": "Data protection policy: Customer personal data must be encrypted both in transit and at rest.",
+    "date": "2025-04-05"
+  },
+  {
+    "doc_id": "POL-005",
+    "text": "Annual leave requests should be submitted at least two weeks in advance through the HR portal.",
+    "date": "2025-05-12"
+  },
+  {
+    "doc_id": "POL-006",
+    "text": "Information Security Policy: Portable storage media such as USB drives must be encrypted before copying sensitive corporate files.",
+    "date": "2025-06-01"
+  },
+  {
+    "doc_id": "POL-007",
+    "text": "Code of Conduct: Anti-harassment and non-discrimination policies apply to all internal and client-facing communication channels.",
+    "date": "2025-07-20"
+  },
+  {
+    "doc_id": "POL-008",
+    "text": "Travel Policy: Business travel accommodations must be booked using the authorized travel management tool.",
+    "date": "2025-08-15"
+  }
+]

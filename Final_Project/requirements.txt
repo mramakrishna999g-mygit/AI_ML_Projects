@@ -1,0 +1,14 @@
+1. Install all the necessary libraries required for the implementation
+
+
+python -m pip install numpy
+python -m pip install pandas
+python -m pip install matplotlib
+python -m pip install seaborn
+python -m pip install scikit-learn
+python -m pip install xgboost
+
+python -m pip install faiss-cpu
+
+# !pip -q install "langchain>=0.3,<0.4" "langchain-core>=0.3,<0.4" "langchain-openai>=0.2,<0.3" "langchain-community>=0.3,<0.4" "langgraph>=0.2,<0.3" "faiss-cpu" "python-dotenv" "tiktoken"
+

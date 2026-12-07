@@ -1,0 +1,130 @@
+[
+    {"id":"S1","name":"Nike Air Zoom Pegasus","category":"shoes","price":95,"brand":"Nike",
+     "specs":"Use: Running, Cushioning: Medium, Weight: Light",
+     "desc":"Daily trainer for road running, balanced cushioning."},
+
+     {"id":"S2","name":"Reebok Nano X2","category":"shoes","price":130,"brand":"Reebok",
+     "specs":"Use: Training, Cushioning: Medium, Weight: Medium",
+     "desc":"Versatile training shoe with stable fit and responsive cushioning."},  
+
+    {"id":"S3","name":"Converse Chuck Taylor","category":"shoes","price":55,"brand":"Converse",
+     "specs":"Use: Casual, Cushioning: Low, Weight: Light",
+     "desc":"Classic casual sneaker, not designed for running."},
+
+    {"id":"S4","name":"Adidas Ultraboost 22","category":"shoes","price":180,"brand":"Adidas",
+     "specs":"Use: Running, Cushioning: High, Weight: Medium",
+     "desc":"Comfortable running shoes with responsive cushioning."},
+
+    {"id":"S5","name":"New Balance 990v5","category":"shoes","price":175,"brand":"New Balance",
+     "specs":"Use: Running, Cushioning: Medium, Weight: Medium",
+     "desc":"Classic running shoe with supportive fit and cushioning."},
+
+    {"id":"S6","name":"Puma RS-X3","category":"shoes","price":110,"brand":"Puma",
+     "specs":"Use: Casual, Cushioning: Medium, Weight: Medium",
+     "desc":"Stylish casual sneaker with comfortable fit and cushioning."}, 
+
+    {"id":"S7","name":"New Balance Fresh Foam 1080v11","category":"shoes","price":150,"brand":"New Balance",
+     "specs":"Use: Running, Cushioning: High, Weight: Medium",
+     "desc":"Balance: Cushioned running shoe with soft midsole and comfortable fit."},   
+
+    {"id":"S8","name":"Brooks Ghost 14","category":"shoes","price":130,"brand":"Brooks",
+     "specs":"Use: Running, Cushioning: Medium, Weight: Medium",
+     "desc":"Brooks: Comfortable running shoe with balanced cushioning and smooth ride."},  
+
+    {"id":"L1","name":"Acer Nitro 5","category":"laptop","price":899,"brand":"Acer",
+     "specs":"i7, RTX 4060, 16GB RAM, 512GB SSD, 144Hz",
+     "desc":"Gaming laptop with dedicated GPU, high refresh display."},
+
+    {"id":"L2","name":"MacBook Air M2","category":"laptop","price":1199,"brand":"Apple",
+     "specs":"M2, 8GB RAM, 256GB SSD, 13.6-inch Retina",
+     "desc":"Lightweight laptop with long battery life and macOS."},
+
+    {"id":"L3","name":"Dell XPS 13","category":"laptop","price":999,"brand":"Dell",
+     "specs":"i5, Intel Iris Xe, 8GB RAM, 256GB SSD, 13.4-inch FHD+",
+     "desc":"Premium ultrabook with compact design and good performance."},
+
+    {"id":"L4","name":"HP Spectre x360","category":"laptop","price":1249,"brand":"HP",
+     "specs":"i7, Intel Iris Xe, 16GB RAM, 512GB SSD, 13.3-inch FHD Touch",
+     "desc":"Convertible laptop with touchscreen and premium design."},
+
+    {"id":"L5","name":"Lenovo ThinkPad X1 Carbon","category":"laptop","price":1399,"brand":"Lenovo",
+     "specs":"i7, Intel Iris Xe, 16GB RAM, 512GB SSD, 14-inch FHD",
+     "desc":"Business laptop with durable build and excellent keyboard."},
+
+    {"id":"L6","name":"Microsoft Surface Laptop 5","category":"laptop","price":1299,"brand":"Microsoft",
+     "specs":"i5, Intel Iris Xe, 8GB RAM, 256GB SSD, 13.5-inch PixelSense",
+     "desc":"Sleek laptop with touchscreen and good performance for everyday tasks."},
+
+    {"id":"L7","name":"Razer Blade 15","category":"laptop","price":1799,"brand":"Razer",
+     "specs":"i7, RTX 3070, 16GB RAM, 512GB SSD, 15.6-inch FHD 144Hz",
+     "desc":"High-performance gaming laptop with dedicated GPU and fast display."},
+
+    {"id":"L8","name":"Acer Swift 3","category":"laptop","price":699,"brand":"Acer",
+     "specs":"i5, Intel Iris Xe, 8GB RAM, 256GB SSD, 14-inch FHD",
+     "desc":"Affordable ultrabook with good performance and long battery life."},       
+
+    {"id":"L9","name":"Asus ZenBook 14","category":"laptop","price":899,"brand":"Asus",
+     "specs":"i7, Intel Iris Xe, 16GB RAM, 512GB SSD, 14-inch FHD",
+     "desc":"Slim and lightweight laptop with good performance and display quality."},
+
+    {"id":"P1","name":"Vivo X80 Pro","category":"phone","price":899,"brand":"Vivo",
+     "specs":"Wireless charging: Yes, 12GB RAM, 256GB storage, 5G",
+     "desc":"High-end phone with great camera performance and sleek design."},  
+
+     {"id":"P2","name":"Google Pixel 7a","category":"phone","price":499,"brand":"Google",
+     "specs":"Wireless charging: Yes, 8GB RAM, 128GB storage, 5G",
+     "desc":"Great camera and clean Android, good value with wireless charging."},
+
+    {"id":"P3","name":"Moto G Power","category":"phone","price":199,"brand":"Motorola",
+     "specs":"Wireless charging: No, 4GB RAM, 64GB storage, 4G",
+     "desc":"Budget phone with big battery, basic performance."},
+
+    {"id":"P4","name":"Samsung Galaxy S23","category":"phone","price":799,"brand":"Samsung",
+     "specs":"Wireless charging: Yes, 8GB RAM, 256GB storage, 5G",
+     "desc":"Flagship phone with excellent display and camera performance."},
+
+    {"id":"P5","name":"OnePlus Nord 2T","category":"phone","price":399,"brand":"OnePlus",
+     "specs":"Wireless charging: No, 8GB RAM, 128GB storage, 5G",
+     "desc":"Affordable phone with good performance and fast charging."},
+
+    {"id":"P6","name":"Sony Xperia 10 IV","category":"phone","price":449,"brand":"Sony",
+     "specs":"Wireless charging: No, 6GB RAM, 128GB storage, 5G",
+     "desc":"Mid-range phone with good display and camera features."},  
+
+    {"id":"P7","name":"Asus ROG Phone 6","category":"phone","price":899,"brand":"Asus",
+     "specs":"Wireless charging: No, 12GB RAM, 256GB storage, 5G",
+     "desc":"Gaming phone with high refresh rate display and powerful performance."},
+
+    {"id":"P8","name":"Oppo Find X5 Pro","category":"phone","price":499,"brand":"Oppo",
+     "specs":"Wireless charging: Yes, 12GB RAM, 256GB storage, 5G",
+     "desc":"Flagship phone with excellent camera and fast charging capabilities."},
+
+    {"id":"H1","name":"boAt Rockerz 480","category":"headphones","price":130,"brand":"boAt",
+     "specs":"Use: RGB LEDs,6 Light Modes, 40mm Drivers,Beast Mode, 60H Battery, ENx Tech",
+     "desc":"Bluetooth Headphones, Wireless Over Ear Headphone with Mic (Black Sabre)."},  
+
+    {"id":"H2","name":"Sony WH-1000XM4","category":"headphones","price":350,"brand":"Sony",
+     "specs":"Use: Noise Cancelling, 30H Battery, Touch Controls, Voice Assistant",
+     "desc":"Industry-leading noise cancelling headphones with exceptional sound quality."},        
+
+    {"id":"H3","name":"Bose QuietComfort 45","category":"headphones","price":329,"brand":"Bose",
+     "specs":"Use: Noise Cancelling, 24H Battery, Comfortable Fit, Voice Assistant",
+     "desc":"Premium noise cancelling headphones with balanced audio and comfort."},    
+
+    {"id":"H4","name":"JBL Live 650BTNC","category":"headphones","price":199,"brand":"JBL",
+     "specs":"Use: Noise Cancelling, 30H Battery, Multi-Device Pairing, Voice Assistant",
+     "desc":"Wireless over-ear headphones with active noise cancellation and JBL Signature Sound."},
+
+    {"id":"H5","name":"Sennheiser Momentum 3","category":"headphones","price":399,"brand":"Sennheiser",
+     "specs":"Use: Noise Cancelling, 17H Battery, Auto On/Off, Smart Pause",
+     "desc":"Premium over-ear headphones with superior sound quality and active noise cancellation."},
+
+    {"id":"H6","name":"Anker Soundcore Life Q30","category":"headphones","price":79,"brand":"Anker",
+     "specs":"Use: Noise Cancelling, 40H Battery, Comfortable Fit, Voice Assistant",
+     "desc":"Affordable over-ear headphones with hybrid active noise cancellation and long battery life."},     
+
+    {"id":"H7","name":"Skullcandy Crusher Evo","category":"headphones","price":149,"brand":"Skullcandy",
+     "specs":"Use: Bass Boost, 40H Battery, Adjustable Sensory Bass, Voice Assistant",
+     "desc":"Over-ear headphones with adjustable sensory bass and long battery life."}
+
+]

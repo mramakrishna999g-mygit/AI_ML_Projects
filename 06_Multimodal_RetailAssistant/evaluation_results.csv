@@ -1,0 +1,6 @@
+query,rec_ids,pass_include,pass_exclude,pass
+Recommend running shoes below $100 for daily road running.,['S1'],True,True,True
+Which phone supports wireless charging under $600?,"['P8', 'P2']",True,True,True
+Suggest a gaming laptop under $1000.,"['L1', 'L9', 'L3']",True,True,True
+Recommend noise cancelling headphones under $200.,"['H6', 'H4']",True,True,True
+Looking for a casual sneaker for everyday wear under $60.,['S3'],True,True,True

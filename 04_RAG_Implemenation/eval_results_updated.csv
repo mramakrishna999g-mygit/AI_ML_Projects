@@ -1,0 +1,38 @@
+run_id,turn,question,answer,citations,used_chunks,latency_sec,prompt_tokens,completion_tokens,total_tokens,model,Manual Evaluation
+Run 1,1,Provide specifications and about the item of iPhone with iOS.,"The iPhone with iOS is the iPhone 16 model. Its key specifications include:
+
+- Brand: Apple
+- Operating System: iOS
+- RAM Memory Installed Size: 128 GB
+- CPU Model: A Series A10
+- Memory Storage Capacity: 128 GB
+
+About this item, the iPhone 16 is built for Apple intelligence, offers total camera control, features photographic styles, and is equipped with a super-smart A18 chip [Doc 1].",['Doc 1'],['Doc 1'],2.2492,1538,98,1636,gpt-4o,"Relevance: 2/2
+Groundedness:2/2
+Citation correctness:2/2
+Conciseness:1/2
+Memory continuity:0/2"
+Run 1,2,What is the CPU Model of iPhone with iOS 20?,I cannot answer this question based on the provided sources.,[],[],1.1615,1658,11,1669,gpt-4o,Refusal Correct
+Run 1,3,Provide specifications and about the item of iPhone with iOS 20.,I cannot answer this question based on the provided sources.,[],[],1.6458,1692,11,1703,gpt-4o,Refusal Correct
+Run 2,1,Provide specifications and about the item of OnePlus Nord CE6 Lite with OxygenOS 16.,"The OnePlus Nord CE6 Lite with OxygenOS 16 has the following specifications:
+
+- Brand: OnePlus
+- Operating System: OxygenOS 16
+- RAM Memory Installed Size: 8 GB
+- CPU Model: Mediatek Dimensity 7400
+- CPU Speed: 2.6 GHz
+
+About this item:
+
+- It is the segment's fastest phone with a 1.03Mn+ AnTuTu score, featuring the MediaTek Dimensity 7400 Apex Processor with enhanced performance, an advanced power-efficient chip, delivering smoother multitasking, faster app launches, and a lag-free everyday experience.
+- It has a massive 7000mAh battery that provides power lasting up to 2 days.
+- The phone supports the segment's highest FPS for gaming with up to 144 FPS support for ultra-smooth, responsive gameplay and up to 90 FPS for top-rated shooters.
+- It features the segment's highest 144Hz refresh rate display.
+- The phone supports 4K video recording and has a triple camera setup, including a 50MP main camera, 8MP front camera, and 2MP depth-assist camera, built to capture every moment with clarity.
+- It is built for smoothness for 5 years, combining real-world toughness with military-grade durability to stay fast and smooth over time [Doc 2].",['Doc 2'],['Doc 2'],3.4209,1544,277,1821,gpt-4o,"Relevance: 2/2
+Groundedness:2/2
+Citation correctness:2/2
+Conciseness:1/2
+Memory continuity:0/2"
+Run 2,2,What is the CPU Model of OnePlus Nord CE6 Lite with OxygenOS 20?,I cannot answer this question based on the provided sources.,[],[],1.241,1847,11,1858,gpt-4o,Refusal Correct
+Run 2,3,Provide specifications and about the item of OnePlus Nord CE6 Lite with OxygenOS 20.,I cannot answer this question based on the provided sources.,[],[],1.0288,1885,11,1896,gpt-4o,Refusal Correct

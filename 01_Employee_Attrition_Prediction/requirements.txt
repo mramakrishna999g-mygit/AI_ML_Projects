@@ -1,0 +1,55 @@
+
+# This file has the list of Python Packages required and the modules used in the implementation 
+
+# Data Manipulation 
+pip install pandas
+pip install numpy
+
+#Visualizations
+pip install matplotlib
+pip install seaborn
+pip install plotly
+pip install mixtend
+
+# Models 
+pip install sklearn
+
+--------------------------------------------------
+
+# ==========# IMPORT LIBRARIES# ===============
+
+# Data manipulation
+import pandas as pd
+import numpy as np
+
+# Visualization
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+import plotly.express as px
+
+from mlxtend.plotting import plot_decision_regions
+
+# Preprocessing
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler, MinMaxScaler, LabelEncoder, OneHotEncoder
+from sklearn.impute import SimpleImputer
+from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+
+from sklearn.feature_selection import VarianceThreshold
+
+# Models 
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
+
+from sklearn.preprocessing import PolynomialFeatures, StandardScaler
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.svm import SVC
+
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.model_selection import GridSearchCV
+from sklearn import tree
+
+from sklearn.model_selection import cross_val_score, StratifiedKFold
